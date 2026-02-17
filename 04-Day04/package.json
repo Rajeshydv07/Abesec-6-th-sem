@@ -1,17 +1,30 @@
 {
-  "name": "day04",
+  "name": "day04-student-crud",
   "version": "1.0.0",
+  "description": "Day 04 - Node.js Student CRUD system using fs/promises with async/await and auto-increment ID",
   "type": "module",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "clean": "echo Reset students.json manually if needed"
   },
   "keywords": [
     "nodejs",
-    "fs",
-    "file-handling"
+    "student-management",
+    "filesystem",
+    "fs-promises",
+    "async-await",
+    "crud",
+    "json-database"
   ],
-  "author": "Rajesh",
+  "author": "Rajesh Yadav",
   "license": "ISC",
-  "description": "Day 04 - Node.js file handling using fs and async/await"
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/day04-student-crud.git"
+  }
 }
