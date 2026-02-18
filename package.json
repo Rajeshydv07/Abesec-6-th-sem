@@ -1,0 +1,20 @@
+{
+  "name": "abesec-6-th-sem",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rajeshydv07/Abesec-6-th-sem.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Rajeshydv07/Abesec-6-th-sem/issues"
+  },
+  "homepage": "https://github.com/Rajeshydv07/Abesec-6-th-sem#readme",
+  "description": ""
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh Yadav",
+    "email": "rajesh.inf000@gmail.com",
+    "password": "Pass@123"
+  },
+  {
+    "id": 2,
+    "name": "Anjali Verma",
+    "email": "anjali.verma@yahoo.com",
+    "password": "Anjali#456"
+  },
+  {
+    "id": 3,
+    "name": "Amit Yadav",
+    "email": "amit.yadav@outlook.com",
+    "password": "Amit@789"
+  },
+  {
+    "id": 4,
+    "name": "Sneha Kapoor",
+    "email": "sneha.kapoor@gmail.com",
+    "password": "Sneha@321"
+  },
+  {
+    "id": 5,
+    "name": "Vikas Singh",
+    "email": "vikas.singh@gmail.com",
+    "password": "Vikas#654"
+  },
+  {
+    "id": 6,
+    "name": "Priya Mehta",
+    "email": "priya.mehta@yahoo.com",
+    "password": "Priya@987"
+  },
+  {
+    "id": 7,
+    "name": "Rohit Gupta",
+    "email": "rohit.gupta@outlook.com",
+    "password": "Rohit#111"
+  },
+  {
+    "id": 8,
+    "name": "Neha Joshi",
+    "email": "neha.joshi@gmail.com",
+    "password": "Neha@222"
+  },
+  {
+    "id": 9,
+    "name": "Kunal Mishra",
+    "email": "kunal.mishra@yahoo.com",
+    "password": "Kunal#333"
+  },
+  {
+    "id": 10,
+    "name": "Pooja Saxena",
+    "email": "pooja.saxena@outlook.com",
+    "password": "Pooja@444"
+  }
+]
