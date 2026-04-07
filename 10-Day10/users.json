@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh",
+    "email": "rajesh@gmail.com",
+    "password": "1234"
+  },
+  {
+    "name": "Rahul",
+    "email": "rahul@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": 2,
+    "name": "Amit",
+    "email": "amit@gmail.com",
+    "password": "abcd"
+  }
+]
